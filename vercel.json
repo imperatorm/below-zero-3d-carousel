@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "below-zero-3d-carousel",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
+
+
