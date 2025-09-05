@@ -1,0 +1,28 @@
+{
+  "name": "below-zero-3d-carousel",
+  "version": "1.0.0",
+  "description": "Interactive 3D carousel with snow effects and volumetric fog",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "threejs",
+    "3d",
+    "carousel",
+    "interactive",
+    "snow",
+    "fog",
+    "webgl"
+  ],
+  "author": "Below Zero",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
